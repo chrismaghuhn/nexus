@@ -31,7 +31,7 @@ Enterprise-grade verifiable data pipeline where:
     - Failures are ISOLATED via circuit breakers
     - All operations are TRACEABLE via structured logging
 
-Author: Claude (Anthropic)
+Author: chrismaghuhn
 License: MIT
 """
 
